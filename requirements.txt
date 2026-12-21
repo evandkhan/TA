@@ -1,0 +1,7 @@
+numpy>=1.22
+pandas
+scipy
+openpyxl
+matplotlib
+mpmath
+h5py
